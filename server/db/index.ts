@@ -1,6 +1,7 @@
 import 'dotenv/config';
 import { drizzle } from "drizzle-orm/node-postgres";
 import { Pool } from "pg";
+import { relations } from "./schemas/relation";
 
 const pool = new Pool({
     host: process.env.DB_HOST!,
@@ -9,4 +10,4 @@ const pool = new Pool({
     user: process.env.DB_USER!,
     password: process.env.DB_PASSWORD!,
 });
-export const db = drizzle({ client: pool });
+export const db = drizzle({ client: pool, relations });

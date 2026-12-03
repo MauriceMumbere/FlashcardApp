@@ -15,7 +15,7 @@ export default defineNuxtConfig({
   alias: {
     '@components': fileURLToPath(new URL('./app/components', import.meta.url)),
     '@composables': fileURLToPath(new URL('./app/composables', import.meta.url)),
-    '@utils': fileURLToPath(new URL('./app/utils', import.meta.url)),
+    '@lib': fileURLToPath(new URL('./app/lib', import.meta.url)),
     '@server': fileURLToPath(new URL('./server', import.meta.url)),
     '@db': fileURLToPath(new URL('./server/db', import.meta.url)),
     '@types': fileURLToPath(new URL('./shared/types', import.meta.url)),
