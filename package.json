@@ -5,16 +5,27 @@
   "scripts": {
     "build": "nuxt build",
     "dev": "nuxt dev",
+    "db:migrate": "npx drizzle-kit migrate",
+    "db:generate": "npx drizzle-kit generate",
     "generate": "nuxt generate",
     "preview": "nuxt preview",
     "postinstall": "nuxt prepare"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.5",
+    "dotenv": "^18.0.10",
+    "drizzle-orm": "1.0.0-rc.6",
     "nuxt": "^4.7.1",
+    "pg": "^8.23.1",
     "tailwindcss": "^4.3.5",
     "vue": "^3.5.46",
     "vue-router": "^5.5.3",
     "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/pg": "^8.23.1",
+    "drizzle-kit": "1.0.0-rc.6",
+    "tsx": "^4.23.15"
   }
 }
